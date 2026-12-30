@@ -1,0 +1,41 @@
+{
+  "name": "agy-auto-resume",
+  "version": "1.0.0",
+  "description": "Zero-dependency, zero-token-overhead auto-resumer and local web dashboard for Google Antigravity quota resets.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "bin": {
+    "agy-resume": "./bin/agy-resume.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "keywords": [
+    "antigravity",
+    "automation",
+    "auto-resume",
+    "quota",
+    "scheduler",
+    "cli",
+    "dashboard"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "ui": "node bin/agy-resume.mjs ui",
+    "doctor": "node bin/agy-resume.mjs doctor",
+    "scan": "node bin/agy-resume.mjs scan",
+    "dry-run": "node bin/agy-resume.mjs run --dry-run --verbose"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "scripts/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ]
+}
